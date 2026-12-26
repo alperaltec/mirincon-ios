@@ -6,3 +6,7 @@
 //
 
 import Foundation
+
+protocol AuthRepository {
+    func login(request: LoginRequestDomain) async throws -> LoginResponseDomain
+}

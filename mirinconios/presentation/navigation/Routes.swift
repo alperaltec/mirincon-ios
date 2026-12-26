@@ -6,3 +6,13 @@
 //
 
 import Foundation
+
+enum AuthRoute: Hashable {
+    case register
+    case forgotPassword
+}
+
+
+enum MainRoute: Hashable {
+    case settings
+}
